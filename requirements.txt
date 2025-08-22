@@ -1,0 +1,6 @@
+streamlit
+google-generativeai
+PyMuPDF
+python-dotenv
+PyPDF2
+fitz
